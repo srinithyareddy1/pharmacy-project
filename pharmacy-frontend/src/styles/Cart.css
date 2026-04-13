@@ -1,0 +1,72 @@
+/* cart page */
+.cart-container {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+/* title */
+.cart-container h2 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+/* cart item */
+.cart-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* remove button */
+.cart-card button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* phone + address */
+.cart-container input,
+.cart-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+/* place order button */
+.place-order-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.upload-box {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upload-icon {
+  font-size: 22px;
+  cursor: pointer;
+}

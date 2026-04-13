@@ -1,0 +1,143 @@
+/* main dashboard */
+.dashboard-container {
+  padding: 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* navbar */
+.dashboard-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* navbar buttons */
+.dashboard-navbar button {
+  margin-left: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: white;
+  color: #2563eb;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* search section */
+.dashboard-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* search input */
+.dashboard-search input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+/* search buttons */
+.dashboard-search button {
+  padding: 12px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* medicine cards grid */
+.medicine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* each card */
+.medicine-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* add button */
+.medicine-card button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.dashboard-upload-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 240px;
+  padding: 14px 24px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f472b6, #c084fc);
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(196, 181, 253, 0.35);
+  transition: all 0.3s ease;
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.dashboard-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #4c1d95;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 16px;
+  margin-left: auto; /* pushes buttons to right */
+}
+
+.nav-btn {
+  background: linear-gradient(135deg, #f472b6, #c084fc);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(192, 132, 252, 0.25);
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+}
